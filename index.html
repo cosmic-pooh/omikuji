@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Yusei+Magic&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href=normalize.css">
+  <link rel="stylesheet" href="style.css">
+  <title>おみくじ</title>
+</head>
+<body>
+  <header class="c-header c-hamburger-menu">
+    <h1 class="header-logo"><a href="index.html">
+      <img src="logo.png" alt="広コンロゴ" width="50vw" height="50vh">
+    </a></h1>
+  <input type="checkbox" name="hamburger" id="hamburger" class="c-hamburger-menu__input"/><!-- 追記 idはlabelのforと同じにする -->
+    <label for="hamburger" class="c-hamburger-menu__bg"></label><!-- 追記 ハンバーガーメニュを開いた時の背景 -->
+    <ul class="c-header__list c-hamburger-menu__list"><!-- 追記 クラスを追記 -->
+      <li class="c-header__list-item">
+        <a href="#omikuji" class="c-header__list-link">Omikuji</a>
+      <li class="c-header__list-item">
+        <a href="mailto:dummy@dummy.com" class="c-header__list-link">Contact</a>
+      </li>
+    </ul>
+    <label for="hamburger" class="c-hamburger-menu__button">
+      <span class="c-hamburger-menu__button-mark"></span>
+      <span class="c-hamburger-menu__button-mark"></span>
+      <span class="c-hamburger-menu__button-mark"></span>
+    </label>
+  </header>
+  <div class="syoukai yusei-magic-regular">
+    <h1>おみくじを引いてみよう！！</h1>
+    <a name="omikuji"><p>当たるもはっけ当あたらぬもはっけ！？</p></a>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
