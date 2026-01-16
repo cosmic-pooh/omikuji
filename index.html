@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -8,13 +9,24 @@
   <link rel="stylesheet" href=normalize.css">
   <link rel="stylesheet" href="style.css">
   <title>おみくじ</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4ZFL5VWFCX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-4ZFL5VWFCX');
+  </script>
 </head>
+
 <body>
   <header class="c-header c-hamburger-menu">
     <h1 class="header-logo"><a href="index.html">
-      <img src="logo.png" alt="広コンロゴ" width="50vw" height="50vh">
-    </a></h1>
-  <input type="checkbox" name="hamburger" id="hamburger" class="c-hamburger-menu__input"/><!-- 追記 idはlabelのforと同じにする -->
+        <img src="logo.png" alt="広コンロゴ" width="50vw" height="50vh">
+      </a></h1>
+    <input type="checkbox" name="hamburger" id="hamburger"
+      class="c-hamburger-menu__input" /><!-- 追記 idはlabelのforと同じにする -->
     <label for="hamburger" class="c-hamburger-menu__bg"></label><!-- 追記 ハンバーガーメニュを開いた時の背景 -->
     <ul class="c-header__list c-hamburger-menu__list"><!-- 追記 クラスを追記 -->
       <li class="c-header__list-item">
@@ -31,9 +43,12 @@
   </header>
   <div class="syoukai yusei-magic-regular">
     <h1>おみくじを引いてみよう！！</h1>
-    <a name="omikuji"><p>当たるもはっけ当あたらぬもはっけ！？</p></a>
+    <a name="omikuji">
+      <p>当たるもはっけ当あたらぬもはっけ！？</p>
+    </a>
   </div>
-  
+
   <script src="script.js"></script>
 </body>
+
 </html>
